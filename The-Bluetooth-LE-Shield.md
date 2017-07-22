@@ -1,3 +1,1 @@
-The Bluetooth LE Shield 
-
 I am using the BLE shield from Redbear labs which seems to work pretty well.  If you intend to make changes to my sketch you will need the nRFgoStudio application to edit the connection settings.  If you are on Windows you are good to go since nRFgoStudio.exe is a Windows app, if you are on a Mac you will need to use an [emulator](https://github.com/tigoe/BLEDocs/wiki/Getting-Started-with-nRF-Studio-Go-on-OSX-and-Linux) to run it.  I found this [tutorial](https://github.com/tigoe/BLEDocs/wiki/Getting-Started-with-nRF-Studio-Go-on-OSX-and-Linux) by tigoe to be quite helpful.
